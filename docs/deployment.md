@@ -1,7 +1,6 @@
 # Deployment (Azure App Service)
 
-The dashboard runs on Azure App Service at
-<https://key-indicators-dashboard.azurewebsites.net>: app
+The dashboard runs on Azure App Service: app
 `key-indicators-dashboard` in resource group `market-dashboard-rg`
 (Switzerland North, B1), subscription *Visual Studio Professional
 Subscription* in the *von Scheidt Consulting - Dev* tenant.
