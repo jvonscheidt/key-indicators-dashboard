@@ -1,8 +1,9 @@
 ## Project context
 
-See `README.md` for scope, the indicator list, architecture, and the
-FR-*/NFR-*/§ requirement IDs that code comments cite throughout `data/`
-and `app.py`.
+See `README.md` for the project overview and indicator list,
+`docs/architecture.md` for scope, architecture, and the `FR-*`/`NFR-*`/`§`
+requirement IDs that code comments cite throughout `data/` and `app.py`, and
+`docs/deployment.md` for Azure App Service provisioning and CI/CD.
 
 `.streamlit/secrets.toml` holds the local `FRED_API_KEY` and is
 gitignored — never commit it or paste its contents into a commit message

@@ -16,7 +16,7 @@
 #   APP_NAME=my-unique-name LOCATION=switzerlandnorth ./scripts/azure-provision.sh
 #
 # After it finishes: give GitHub Actions an OIDC identity with Website
-# Contributor on the app — see "CI/CD" in README.md's Deploy section.
+# Contributor on the app — see docs/deployment.md (CI/CD).
 #
 set -euo pipefail
 
@@ -76,5 +76,5 @@ az webapp config set \
 
 URL="https://$(az webapp show --name "$APP_NAME" --resource-group "$RESOURCE_GROUP" --query defaultHostName -o tsv)"
 echo "==> Infrastructure ready. App URL: $URL"
-echo "    Next: set up the GitHub OIDC identity (README > Deploy > CI/CD),"
+echo "    Next: set up the GitHub OIDC identity (docs/deployment.md > CI/CD),"
 echo "    then push to main to deploy."
