@@ -3,7 +3,7 @@
 # Transitive deps are resolved by pip; only direct imports are pinned here.
 
 # UI / charting
-streamlit==1.67.0
+streamlit==1.68.0
 plotly==7.2.0
 
 # Data sources
