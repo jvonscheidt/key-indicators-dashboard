@@ -20,4 +20,4 @@ tenacity==9.2.1
 # Tests / formatting / linting
 black==26.12.0
 pytest==9.2.0
-ruff==0.17.6
+ruff==0.17.7
